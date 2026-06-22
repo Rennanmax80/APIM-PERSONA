@@ -63,6 +63,11 @@ export default function RoutesPage() {
       headerName: 'Path',
       width: 250,
     },
+    {
+      field: 'name',
+      headerName: 'Nome',
+      width: 200,
+    },
 
     {
       field: 'upstream',
@@ -82,6 +87,11 @@ export default function RoutesPage() {
       ),
     },
 
+    {
+      field: 'tags',
+      headerName: 'Tags',
+      width: 150,
+    },
     {
       field: 'requests',
       headerName: 'Requests',
